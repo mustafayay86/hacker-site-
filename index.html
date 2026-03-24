@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【H A C K E R   H U B】</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+        
+        body {
+            background: #000000;
+            color: #00ff00;
+            font-family: 'VT323', monospace;
+            font-size: 24px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            text-shadow: 0 0 10px #00ff00;
+        }
+        .glitch {
+            position: relative;
+            animation: glitch 1s infinite;
+        }
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(2px, -2px); }
+            60% { transform: translate(-2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 3px solid #00ff00;
+            font-size: 48px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        .link-box {
+            background: rgba(0, 255, 0, 0.1);
+            border: 2px solid #00ff00;
+            padding: 20px;
+            margin: 20px 0;
+            transition: all 0.3s;
+        }
+        .link-box:hover {
+            background: rgba(0, 255, 0, 0.3);
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #00ff00;
+        }
+        a {
+            color: #00ff00;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #ffffff;
+            text-shadow: 0 0 15px #00ff00;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+            border-top: 2px solid #00ff00;
+        }
+        .scanline {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(transparent, rgba(0,255,0,0.03));
+            pointer-events: none;
+            animation: scan 4s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    
+    <header>
+        <span class="glitch">【H A C K E R   H U B】</span>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align:center;">↓ LİNKLERİN BURADA ↓</h2>
+        
+        <div class="link-box">
+            <a href="https://discord.gg/XXXXXXXX" target="_blank">🔥 Discord Sunucum</a>
+            <p style="font-size:18px; margin-top:5px;">Katıl ve hack’le beraber ol!</p>
+        </div>
+        
+        <div class="link-box">
+            <a href="https://discord.gg/XXXXXXXX" target="_blank">🤖 Botumun Invite Linki</a>
+        </div>
+        
+        <div class="link-box">
+            <a href="https://youtube.com/XXXX" target="_blank">📹 YouTube Kanalım</a>
+        </div>
+        
+        <!-- İstediğin kadar link ekleyebilirsin, aynı yapıyı kopyala -->
+    </div>
+
+    <footer>
+        &copy; 2026 - UNDERGROUND ACCESS ONLY<br>
+        <span style="font-size:16px;">Made with ☠️ by YOU</span>
+    </footer>
+</body>
+</html>
